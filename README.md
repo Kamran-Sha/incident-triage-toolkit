@@ -79,7 +79,7 @@ Console messages:
   - `[2] Parsed events: N`
   - `[3] Generated alerts: N (high/med/low breakdown)`
   - `[4] Writing outputs: events.jsonl, alerts.json, report.md`
-  - `[5] Done ✅`
+  - `[5] Done `
 - `--head N` prints the first N normalized events after parsing (default `3`).
 
 ### Phase 2: Alerts (`outputs/alerts.json`)
