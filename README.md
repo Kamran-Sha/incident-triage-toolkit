@@ -120,7 +120,7 @@ Report sections:
 - Findings (alerts + severity + evidence)
 - Recommended next steps
 
-## How To Explain This In An Interview
+## How To Explain This In An Interview (remainder)
 - I built a full security triage pipeline, not just a parser.
 - I separated ingestion, parsing, normalization, detection, and reporting into small modules.
 - I normalized log data so detection logic stays reusable and simple.
