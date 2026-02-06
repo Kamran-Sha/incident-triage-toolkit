@@ -120,14 +120,18 @@ Report sections:
 - Findings (alerts + severity + evidence)
 - Recommended next steps
 
-## How To Explain This In An Interview (remainder)
-- I built a full security triage pipeline, not just a parser.
-- I separated ingestion, parsing, normalization, detection, and reporting into small modules.
-- I normalized log data so detection logic stays reusable and simple.
-- I implemented time-window detection for bruteforce activity by source IP.
-- I handled syslog timestamps that do not include a year by applying a default year strategy.
-- I generated both machine-friendly outputs (JSON/JSONL) and stakeholder-friendly output (Markdown report).
-- I made it easy to run on Windows and VS Code with module-based execution.
+## How I Usually Explain This Project in an Interview
+
+When I talk about this project, I usually explain it like this:
+
+- I wanted to build a full security triage pipeline, not just parse logs, because that reflects how SOC work actually happens.
+- I split ingestion, parsing, normalization, detection, and reporting into small modules to keep the logic easy to reason about and extend.
+- I normalized all log data early so detection rules stay simple and reusable.
+- I implemented time-window based detection to identify brute-force behaviour by source IP, which is a common real-world SOC scenario.
+- I handled syslog timestamps without a year by applying a simple default-year strategy so events can still be sorted and correlated.
+- I focused on producing both machine-friendly outputs (JSON/JSONL) and a human-readable incident report in Markdown.
+- I made the tool easy to run on Windows and in VS Code, since that’s the environment I actually use day-to-day.
+
 
 ## What I Learned (Template)
 - Parsing:
